@@ -15,17 +15,32 @@ import { ThemedView } from './themed-view';
 
 import { Colors, MaxContentWidth, Spacing } from '@/constants/theme';
 
+
 export default function AppTabs() {
   return (
     <Tabs>
       <TabSlot style={{ height: '100%' }} />
+
       <TabList asChild>
         <CustomTabList>
-          <TabTrigger name="home" href="/" asChild>
-            <TabButton>Home</TabButton>
+          <TabTrigger name="index" href="/" asChild>
+            <TabButton>Início</TabButton>
           </TabTrigger>
+
           <TabTrigger name="explore" href="/explore" asChild>
-            <TabButton>Explore</TabButton>
+            <TabButton>Explorar</TabButton>
+          </TabTrigger>
+
+          <TabTrigger name="bibliotecas" href="/bibliotecas" asChild>
+            <TabButton>Bibliotecas</TabButton>
+          </TabTrigger>
+
+          <TabTrigger name="espacos" href="/espacos" asChild>
+            <TabButton>Espaços</TabButton>
+          </TabTrigger>
+
+          <TabTrigger name="atividades" href="/atividades" asChild>
+            <TabButton>Atividades</TabButton>
           </TabTrigger>
         </CustomTabList>
       </TabList>
