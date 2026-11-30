@@ -25,7 +25,9 @@ export default function HomeScreen() {
             </ThemedText>
 
             <ThemedText style={styles.description}>
-Informação mais perto de você.            </ThemedText>
+Informação mais perto de você.
+            alteracacao realizada para a atividade
+            </ThemedText>
 
             <View style={styles.card}>
               <ThemedText style={styles.cardTitle}>
